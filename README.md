@@ -27,7 +27,7 @@ AMD EPYC 7763 2.91GHz, 1 CPU, 4 logical and 2 physical cores
 
 ## Prompt
 
-```
+````
 Create a C# BenchmarkDotNet project comparing the Mapperly NuGet package vs serialization/deserialization vs manual mapping.
 
 ## Setup 
@@ -121,7 +121,7 @@ var destination = JsonSerializer.Deserialize<DestinationModel>(utf8Bytes, option
 ## Benchmark: Manual mapping
 
 Manually map the string properties and string array values. Use reference copy, don't clone when not necessary.
-```
+````
 
 ## License
 
